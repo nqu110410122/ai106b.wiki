@@ -1,3 +1,1 @@
-# 梯度下降法
-## 專為程式人寫的神經網路導論 (以反傳遞演算法為入門磚)  https://www.slideshare.net/ccckmit/ss-77490577
-### 看完上方的影片在閱讀這篇文章  http://karpathy.github.io/neuralnets/
+神經網路－梯度下降法https://github.com/nqu110410122/ai106b/wiki/%E7%A5%9E%E7%B6%93%E7%B6%B2%E8%B7%AF
