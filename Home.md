@@ -1,2 +1,2 @@
 ## 神經網路－梯度下降法  https://github.com/nqu110410122/ai106b/wiki/%E7%A5%9E%E7%B6%93%E7%B6%B2%E8%B7%AF
-## 神經網路（一）  https://github.com/nqu110410122/ai106b/wiki/%E7%A5%9E%E7%B6%93%E7%B6%B2%E8%B7%AF%EF%BC%88%E4%B8%80%EF%BC%89
+## 神經網路（一） https://github.com/nqu110410122/ai106b.wiki.git
